@@ -4,6 +4,12 @@
 
 Shop plugin for [MoonShine](https://getmoonshine.app) v5 (Laravel 13).
 
+![moonshine-shop: Screenshot 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-shop/main/docs/images/shop.png)
+
+![moonshine-shop: Screenshot 2](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-shop/main/docs/images/shop-orders.png)
+
+![moonshine-shop: Screenshot 3](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-shop/main/docs/images/shop-order.png)
+
 ## Features
 
 - Data model for catalog, taxes, cart, orders, coupons, discount rules and reviews (`shop_*` tables).
@@ -90,6 +96,12 @@ Without configuration there is exactly one channel `default`, and everything sta
 
 ```bash
 composer require schilinskialexander/moonshine-shop
+```
+
+The shop stores images with [spatie/laravel-medialibrary](https://github.com/spatie/laravel-medialibrary). Publish its media table once before migrating:
+
+```bash
+php artisan vendor:publish --provider="Spatie\MediaLibrary\MediaLibraryServiceProvider" --tag=medialibrary-migrations
 php artisan migrate
 ```
 

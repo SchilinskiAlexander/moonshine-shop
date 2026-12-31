@@ -4,6 +4,12 @@
 
 Shop-Plugin für [MoonShine](https://getmoonshine.app) v5 (Laravel 13).
 
+![moonshine-shop: Bildschirmfoto 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-shop/main/docs/images/shop.png)
+
+![moonshine-shop: Bildschirmfoto 2](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-shop/main/docs/images/shop-orders.png)
+
+![moonshine-shop: Bildschirmfoto 3](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-shop/main/docs/images/shop-order.png)
+
 ## Funktionen
 
 - Datenmodell für Katalog, Steuern, Warenkorb, Bestellungen, Gutscheine, Rabattregeln und Bewertungen (Tabellen `shop_*`).
@@ -91,6 +97,12 @@ Ohne Konfiguration gibt es genau einen Kanal `default`, alles bleibt wie bisher.
 
 ```bash
 composer require schilinskialexander/moonshine-shop
+```
+
+Der Shop speichert Bilder mit [spatie/laravel-medialibrary](https://github.com/spatie/laravel-medialibrary). Dessen Media-Tabelle vor dem Migrieren einmalig veröffentlichen:
+
+```bash
+php artisan vendor:publish --provider="Spatie\MediaLibrary\MediaLibraryServiceProvider" --tag=medialibrary-migrations
 php artisan migrate
 ```
 

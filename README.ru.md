@@ -4,6 +4,12 @@
 
 Плагин магазина для [MoonShine](https://getmoonshine.app) v5 (Laravel 13).
 
+![moonshine-shop: Снимок экрана 1](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-shop/main/docs/images/shop.png)
+
+![moonshine-shop: Снимок экрана 2](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-shop/main/docs/images/shop-orders.png)
+
+![moonshine-shop: Снимок экрана 3](https://raw.githubusercontent.com/SchilinskiAlexander/moonshine-shop/main/docs/images/shop-order.png)
+
 ## Возможности
 
 - Модель данных для каталога, налогов, корзины, заказов, купонов, правил скидок и отзывов (таблицы `shop_*`).
@@ -90,6 +96,12 @@
 
 ```bash
 composer require schilinskialexander/moonshine-shop
+```
+
+Магазин хранит изображения через [spatie/laravel-medialibrary](https://github.com/spatie/laravel-medialibrary). Перед миграцией один раз опубликуйте таблицу media:
+
+```bash
+php artisan vendor:publish --provider="Spatie\MediaLibrary\MediaLibraryServiceProvider" --tag=medialibrary-migrations
 php artisan migrate
 ```
 
